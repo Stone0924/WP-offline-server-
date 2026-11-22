@@ -44,7 +44,7 @@ app.get('/login', (req, res) => {
             <div style="text-align: center; margin-top: 20px;">
               <div style="background: rgba(255, 255, 255, 0.5); padding: 10px; font-size: 16px;">
                 <h3>[-LEGEND YUSUF ]</h3>
-                <p>[ ❤️ OFFLINE WHATSAPP SERVER ❤️ ] </p>
+                <p>[ ❤️ SAM OFFLINE WHATSAPP SERVER ❤️ ] </p>
               </div>
             </div>
           </div>
